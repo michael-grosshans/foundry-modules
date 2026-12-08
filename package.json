@@ -1,0 +1,19 @@
+{
+  "name": "foundry-modules",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.5",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build:fix-structures": "tsc src/pf2e/kingmaker.ts src/pf2e/kingmaker-structures.ts src/pf2e/kingmaker-activities.ts src/pf2e/fix-buildings.ts --outfile build/pf2e/fix-buildings.js --target es2017 && esbuild build/pf2e/fix-buildings.js --minify --outfile=build/pf2e/fix-buildings.min.js",
+    "build:register-activities": "tsc src/pf2e/kingmaker.ts  src/pf2e/register-activities.ts --outfile build/pf2e/register-activities.js --target es2017 && esbuild build/pf2e/register-activities.js --minify --outfile=build/pf2e/register-activities.min.js",
+    "build:show-activities": "tsc src/pf2e/kingmaker.ts src/pf2e/show-activities.ts --outfile build/pf2e/show-activities.js --target es2017 && esbuild build/pf2e/show-activities.js --minify --outfile=build/pf2e/show-activities.min.js",
+    "build:show-structures": "tsc src/pf2e/kingmaker.ts src/pf2e/kingmaker-structures.ts src/pf2e/show-structures.ts --outfile build/pf2e/show-structures.js --target es2017 && esbuild build/pf2e/show-structures.js --minify --outfile=build/pf2e/show-structures.min.js",
+    "build:two-element-infusion": "tsc src/pf2e/two-element-infusion.ts --outfile build/pf2e/two-element-infusion.js --target es2017 && esbuild build/pf2e/two-element-infusion.js --outfile=build/pf2e/two-element-infusion.min.js"
+  }
+}
